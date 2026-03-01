@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Stats preview card component</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <picture class="img-box">
+          <source
+            media="(max-width: 32rem)"
+            srcset="./images/image-header-mobile.jpg"
+          />
+            <img src="./images/image-header-desktop.jpg" alt="header desktop" />
+        </picture>
+        <div class="content">
+          <h1 class="title">
+            Get <span class="accent">insights</span> that help your business
+            grow.
+          </h1>
+          <p class="description">
+            Discover the benefits of data analytics and make better decisions
+            regarding revenue, customer experience, and overall efficiency.
+          </p>
+          <div class="stats">
+            <div class="stat">
+              <p class="num">10k+</p>
+              <p class="name">companies</p>
+            </div>
+            <div class="stat">
+              <p class="num">314</p>
+              <p class="name">templates</p>
+            </div>
+            <div class="stat">
+              <p class="num">12m+</p>
+              <p class="name">queries</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
